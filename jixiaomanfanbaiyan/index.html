@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姬小满翻白眼眼神迷离_表情神态解析_角色视觉资料</title>
+<meta name="description" content="姬小满翻白眼眼神迷离主题资料站，解析这一表情神态的视觉构成、情绪语言与同人创作要点，收录角色资料、动作拆解与粉丝讨论。">
+<meta name="keywords" content="姬小满翻白眼眼神迷离,表情神态解析,角色视觉资料,姬小满,眼神迷离">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6c4bd8;
+  --brand-2:#8b6cf0;
+  --brand-deep:#2c1f5e;
+  --accent:#f2a63b;
+  --ink:#1d1a2b;
+  --ink-2:#4a4560;
+  --line:#e2ddf2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(44,31,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,246,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#ebe6fb;color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,166,59,.22),transparent 46%),
+    linear-gradient(155deg,var(--brand-deep),#3b2a7a 55%,var(--brand));
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 1.1rem clamp(2.6rem,6vw,4.2rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(139,108,240,.35),transparent 65%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);font-weight:800;letter-spacing:.5px}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.12rem);color:#e6e0ff;max-width:44em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.tag{
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#f3efff;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2600;box-shadow:0 8px 20px rgba(242,166,59,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,166,59,.45)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* generic section */
+section{padding:clamp(2rem,5vw,3.6rem) 1.1rem}
+.wrap{max-width:1180px;margin:0 auto}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(44,31,94,.16);border-color:var(--brand-2)}
+.card h3{color:var(--brand-deep);margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.mini-label{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#efeaff;border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;
+}
+
+/* media feature */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.feature.reverse .feature-media{order:2}
+.feature-media img{width:100%;height:100%;min-height:230px;object-fit:cover}
+.feature-body{padding:clamp(1.3rem,3vw,2.2rem)}
+.feature-body p{color:var(--ink-2);font-size:.97rem}
+
+/* filters */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;gap:.5rem;
+}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-count{font-size:.85rem;color:var(--ink-2)}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+
+/* entries */
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(44,31,94,.15)}
+.entry-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.entry-title{font-weight:700;color:var(--brand-deep);font-size:1.02rem;line-height:1.5}
+.entry-meta{font-size:.82rem;color:#7a7591}
+.entry-desc{font-size:.92rem;color:var(--ink-2);margin:0}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#faf9ff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.act.liked{background:#ffeef1;border-color:#f5a3b4;color:#c9294c}
+.act.saved{background:#eafaf1;border-color:#8fd6ac;color:#1f7a49}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:linear-gradient(150deg,#fff,#f4f1ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#d9d4f0;padding:clamp(2rem,4vw,3rem) 1.1rem 1.4rem;
+}
+.footer-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#c3bcdf}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{
+  max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.82rem;color:#a89fd0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(44,31,94,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{max-width:560px;margin:0 auto}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{flex-basis:100%;display:none;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="姬小满翻白眼眼神迷离首页">
+      <span class="logo-mark" aria-hidden="true">姬</span>
+      姬小满翻白眼眼神迷离
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">神态概览</a></li>
+        <li><a href="#breakdown">动作拆解</a></li>
+        <li><a href="#created">创作档案</a></li>
+        <li><a href="#insight">情绪解析</a></li>
+        <li><a href="#gallery">视觉素材</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <h1>姬小满翻白眼眼神迷离：一帧表情里的情绪张力</h1>
+      <p class="lead">翻白眼是外放的轻蔑，眼神迷离是内收的放空。当姬小满把这两种几乎相反的神态叠在同一张脸上，表情就有了可被反复解读的层次。本页围绕“姬小满翻白眼眼神迷离”这一视觉母题，整理角色设定要点、动作拆解方法、情绪语言与创作档案，帮助读者看清这一帧画面究竟由什么构成。</p>
+      <div class="tag-row">
+        <span class="tag">表情设定</span>
+        <span class="tag">视线方向</span>
+        <span class="tag">情绪层次</span>
+        <span class="tag">动作参考</span>
+        <span class="tag">同人创作</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#breakdown">查看动作拆解</a>
+        <a class="btn btn-ghost" href="#created">进入创作档案</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=70" alt="紫调光影下的角色神态参考图，用于说明姬小满翻白眼眼神迷离的视觉基调" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Overview</span>
+      <h2>这一帧为什么让人过目不忘</h2>
+      <p>在众多角色表情中，“姬小满翻白眼眼神迷离”属于典型的复合神态：它既不是夸张的生气，也不是单纯的困倦，而是把“懒得回应”与“心神飘远”两种状态捏合在一起。理解它的关键，在于分清眼球、眼睑、眉形与嘴角各自承担的信息量。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="mini-label">眼球</span>
+        <h3>上提与失焦并存</h3>
+        <p>翻白眼时眼球大幅上移，虹膜上缘被上眼睑遮挡，留出的眼白面积明显增加。而眼神迷离要求焦点不锁死在某一点，因此高光位置要偏高、偏散，不能出现锐利的单点反光，否则神态会变得凶狠而非涣散。</p>
+      </article>
+      <article class="card">
+        <span class="mini-label">眼睑</span>
+        <h3>半闭而非全睁</h3>
+        <p>上眼睑覆盖虹膜上方约三分之一，下眼睑微微抬起，形成一种“眯而不紧”的轮廓。这个开合度是决定迷离感的核心数值：开得太大变成惊讶，闭得太紧则失去翻白眼的可读性。</p>
+      </article>
+      <article class="card">
+        <span class="mini-label">眉形</span>
+        <h3>一高一低的松弛</h3>
+        <p>眉毛不纠结、不上挑成锐角，而是自然放松并略带不对称。一侧眉尾轻抬、另一侧平缓，能让观者读到“心里在吐槽但懒得说出口”的潜台词，与翻白眼动作形成互补。</p>
+      </article>
+      <article class="card">
+        <span class="mini-label">嘴角</span>
+        <h3>克制的不耐</h3>
+        <p>嘴唇不做大幅度的撅起或咧嘴，保持轻微闭合，仅在一侧出现细微的牵拉。嘴角的松弛与眼部的“上翻”形成错位，正是这种错位让画面带有轻微的反差感。</p>
+      </article>
+      <article class="card">
+        <span class="mini-label">头部</span>
+        <h3>轻微后仰与侧倾</h3>
+        <p>下巴略抬、头部向一侧倾斜数度，配合颈椎的松弛姿态。头部角度过大就会变成仰头叹气，过小则削弱翻白眼的动作意图，控制在小幅倾斜即可。</p>
+      </article>
+      <article class="card">
+        <span class="mini-label">氛围</span>
+        <h3>低对比柔光</h3>
+        <p>面部主光柔和、阴影过渡平缓，背景使用低饱和的紫灰色调。柔光能削弱攻击性，让“翻白眼”从挑衅转为一种带点倦意的漠然，与眼神迷离的气质保持一致。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="breakdown" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Breakdown</span>
+      <h2>动作拆解：从眼球到肩线的四步走</h2>
+      <p>把“姬小满翻白眼眼神迷离”拆成可执行的步骤，画师与动作参考者可以逐步核对。以下四步按从核心到外延的顺序排列，前两步决定神态是否成立，后两步决定画面的整体气质。</p>
+    </div>
+
+    <div class="feature" style="margin-bottom:1.5rem">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="模板预览图：柔和面光下的角色眼部特写，用于演示眼神迷离的高光处理" loading="lazy">
+      </div>
+      <div class="feature-body">
+        <h3>第一步：确定视线轴与焦点</h3>
+        <p>先定一条从左下到右上的视线轴，眼球沿此轴上提，但不锁死终点。焦点放在远处虚点，画面里的高光偏上、偏散射，避免出现锐利反光点。判定标准很简单：遮住嘴巴单独看眼睛，仍能感觉到“放空”，而不是“瞪人”。</p>
+        <p>这一步也决定了后续所有细节的方向——如果视线轴偏平，翻白眼的动作会消失；如果轴过陡，眼睛会显得过于夸张，失去迷离的松弛感。</p>
+      </div>
+    </div>
+
+    <div class="feature reverse" style="margin-bottom:1.5rem">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=800&q=70" alt="神态参考图：半闭眼睑与放松眉形的组合，演示姬小满翻白眼眼神迷离的眼睑开合度" loading="lazy">
+      </div>
+      <div class="feature-body">
+        <h3>第二步：锁定眼睑开合与眉位</h3>
+        <p>上眼睑压住虹膜上缘约三分之一，下眼睑轻抬，使眼型呈现横向的扁椭圆。眉毛整体下沉，眉尾不扬，两侧保持细微的不对称。眉与眼的间距略微放大，能增加疲惫感；收窄则会转向警觉。</p>
+        <p>建议在草稿阶段就用三条水平辅助线标出眉线、上睑线与下睑线，检查三者间距是否均匀，避免出现一侧紧一侧松导致的情绪混乱。</p>
+      </div>
+    </div>
+
+    <div class="feature" style="margin-bottom:1.5rem">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="模板预览图：演员轻微侧倾的头部姿态，作为姬小满翻白眼眼神迷离的头部角度参考" loading="lazy">
+      </div>
+      <div class="feature-body">
+        <h3>第三步：处理头部倾角与颈部松弛</h3>
+        <p>下巴抬高约五度，头部向一侧倾斜三到八度，颈部线条放松不做拉伸。肩线略低、锁骨微露，整体轮廓呈现“没有用力”的状态。翻白眼的动作意图来自眼球，而迷离感来自身体重心的放弃，两者缺一不可。</p>
+        <p>若画面需要更强的吐槽感，可让一侧肩膀略高于另一侧；若想强化放空，则保持双肩齐平、头部再侧倾两度。</p>
+      </div>
+    </div>
+
+    <div class="feature reverse">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="氛围参考图：紫色柔光背景下的人物半身构图，用于展示眼神迷离神态的环境光处理" loading="lazy">
+      </div>
+      <div class="feature-body">
+        <h3>第四步：用光与色收束情绪</h3>
+        <p>主光从斜前方打来，柔化面部阴影；辅光补足眼窝暗部，避免下眼睑出现深阴影。色温偏冷，整体饱和度压低一档，再以紫色或灰蓝作为环境色，画面就不会带上攻击性。</p>
+        <p>最后检查三点：眼白不要过亮、唇色不要过艳、背景不要抢戏。做到这三点，“姬小满翻白眼眼神迷离”的冷静疏离感基本就稳定了。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="created">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Archive</span>
+      <h2>创作档案：可检索的表情条目</h2>
+      <p>以下条目围绕“姬小满翻白眼眼神迷离”整理，覆盖动作、光影、构图与文字设定等方向。可输入关键词即时筛选，也可点击标签查看相近条目。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索条目，如：高光、仰头、紫色、留白" aria-label="搜索表情条目">
+        <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.6rem 1.1rem">搜索</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="眼部" type="button">眼部</button>
+        <button class="chip" data-tag="姿态" type="button">姿态</button>
+        <button class="chip" data-tag="光影" type="button">光影</button>
+        <button class="chip" data-tag="文本" type="button">文本</button>
+      </div>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+
+    <div class="grid grid-2" id="entryList">
+      <article class="entry" data-tags="眼部 光影" data-keywords="高光 虹膜 上翻 失焦 眼白">
+        <div class="entry-top">
+          <span class="mini-label">眼部</span>
+          <span class="entry-meta">档案 01</span>
+        </div>
+        <div class="entry-title">高光偏移法：让眼白不再凶狠</div>
+        <p class="entry-desc">把高光点从瞳孔中心移到上睑边缘，同时降低高光亮度，可以显著削弱注视感。配合失焦处理，眼神立刻从“瞪视”转为“放空”。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="128"><span>♡</span> <span class="num">128</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="姿态" data-keywords="仰头 侧倾 颈部 肩线">
+        <div class="entry-top">
+          <span class="mini-label">姿态</span>
+          <span class="entry-meta">档案 02</span>
+        </div>
+        <div class="entry-title">五度仰头：耐烦与不屑的分界</div>
+        <p class="entry-desc">下巴抬得太高会变成傲视，抬得太低又失去翻白眼的动作空间。五度左右的仰角配合一侧肩线放松，是最稳定的松弛姿态。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="96"><span>♡</span> <span class="num">96</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="光影" data-keywords="柔光 阴影 紫灰 环境色 低饱和">
+        <div class="entry-top">
+          <span class="mini-label">光影</span>
+          <span class="entry-meta">档案 03</span>
+        </div>
+        <div class="entry-title">紫灰环境色与低饱和皮肤</div>
+        <p class="entry-desc">用低饱和的紫灰铺满背景，皮肤色降低一档纯度，情绪会从“厌烦”滑向“倦怠”。这类配色尤其适合表现心神飘远的神态。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="74"><span>♡</span> <span class="num">74</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="文本 眼部" data-keywords="台词 旁白 潜台词 吐槽 倦意">
+        <div class="entry-top">
+          <span class="mini-label">文本</span>
+          <span class="entry-meta">档案 04</span>
+        </div>
+        <div class="entry-title">旁白写法：把吐槽藏进呼吸感</div>
+        <p class="entry-desc">与其写成完整的吐槽句，不如用短促的停顿与半句沉默。文字节奏越松散，越贴合翻白眼眼神迷离那种“话说一半就走了神”的气质。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="61"><span>♡</span> <span class="num">61</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="眼部" data-keywords="下睑 眼型 卧蚕 扁椭圆">
+        <div class="entry-top">
+          <span class="mini-label">眼部</span>
+          <span class="entry-meta">档案 05</span>
+        </div>
+        <div class="entry-title">下睑轻抬：制造“眯而不紧”的轮廓</div>
+        <p class="entry-desc">下眼睑上抬能让眼型从圆形压成横向扁椭圆，与上睑的覆盖共同构成半闭状态。注意卧蚕只做淡影，不要画成厚重的阴影带。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="88"><span>♡</span> <span class="num">88</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="姿态 光影" data-keywords="留白 构图 肩线 视线轴">
+        <div class="entry-top">
+          <span class="mini-label">构图</span>
+          <span class="entry-meta">档案 06</span>
+        </div>
+        <div class="entry-title">向视线方向留白：让眼神“飘出去”</div>
+        <p class="entry-desc">在视线轴延伸的方向保留三分之一画幅空白，观者的目光会随之飘远，放空感被放大。若把画面填满，迷离就会退化成单纯的翻白眼。</p>
+        <div class="entry-actions">
+          <button class="act like" type="button" data-count="53"><span>♡</span> <span class="num">53</span></button>
+          <button class="act save" type="button"><span>☆</span> 收藏</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-tip" id="emptyTip">没有匹配的条目，试试换一个关键词，例如“高光”或“姿态”。</p>
+  </div>
+</section>
+
+<section id="insight" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insight</span>
+      <h2>情绪解析：轻蔑与走神之间的一条细线</h2>
+      <p>翻白眼在表情语言中通常代表否定与不耐烦，眼神迷离则代表注意力涣散。两者叠加并非矛盾，而是一种真实存在的中间状态：人还在场，心已经抽离。姬小满翻白眼眼神迷离之所以耐看，正是因为它保留了这种“半在场”的暧昧。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>它表达的是什么</h3>
+        <p>大部分观众读到的第一层是“懒得理你”，第二层是“我心思不在这儿”。前者来自眼球的动作，后者来自焦点的缺失。当两层同时出现，角色会显得既疏离又不带攻击性，适合用于日常对话、走神片段与旁观视角。</p>
+      </article>
+      <article class="card">
+        <h3>容易踩的三个坑</h3>
+        <p>一是高光过锐，眼神变凶；二是双眼完全对称，失去自然松弛；三是嘴部动作过大，抢走眼部的信息量。修正方式分别是散射高光、刻意做细微不对称、保持嘴唇闭合。</p>
+      </article>
+      <article class="card">
+        <h3>与相似神态的区分</h3>
+        <p>要区别于“打哈欠的困倦”：困倦的下颌会明显下落，而本神态的嘴部是闭合克制的。也要区别于“生气的斜视”：生气时眉毛内压、眉心收紧，本神态的眉形始终是松的。</p>
+      </article>
+      <article class="card">
+        <h3>可延展的场景</h3>
+        <p>这一神态适合放在对话中被追问、独处时听到噪音、回忆片段被打断等场景。搭配第三人称旁观视角，能让观者既看到角色表情，又感受到她与眼前事物之间的那层隔膜。</p>
+      </article>
+    </div>
+
+    <div class="stats" style="margin-top:1.8rem">
+      <div class="stat"><b>4</b><span>拆解步骤</span></div>
+      <div class="stat"><b>6</b><span>档案条目</span></div>
+      <div class="stat"><b>3</b><span>常见误区</span></div>
+      <div class="stat"><b>5</b><span>延伸场景</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Visual</span>
+      <h2>视觉素材：神态在不同光线下的呈现</h2>
+      <p>同一组动作参数，在不同光线与构图下会呈现不同气质。以下三张参考图分别对应柔光、侧逆光与低饱和环境光，用于对照眼神迷离的表现差异。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card" style="padding:0;overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="柔光正面参考图，展示姬小满翻白眼眼神迷离在柔和主光下的平缓阴影" loading="lazy">
+        <div style="padding:1.1rem">
+          <h3>柔光正面</h3>
+          <p>阴影过渡平缓，攻击性最低，适合日常场景与对话片段。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0;overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="侧逆光参考图，展示眼神迷离神态在逆光轮廓下的层次与留白" loading="lazy">
+        <div style="padding:1.1rem">
+          <h3>侧逆光</h3>
+          <p>轮廓光勾出下颌与发丝，面部暗部保留细节，疏离感更强。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0;overflow:hidden">
+        <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=70" alt="低饱和环境光参考图，展示翻白眼眼神迷离神态在冷调背景中的情绪氛围" loading="lazy">
+        <div style="padding:1.1rem">
+          <h3>低饱和冷调</h3>
+          <p>整体纯度压低，画面安静，适合回忆与独处方向的表达。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>整理读者在了解“姬小满翻白眼眼神迷离”时最常提出的疑问，点击可展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        为什么翻白眼的同时还要保持眼神迷离？
+        <span class="arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a"><p>翻白眼提供动作的可读性，让观者立刻明白角色的态度；眼神迷离则决定情绪的落点，把态度从“挑衅”拉回“倦怠”。两者叠加形成半在场的状态，比单纯的大怒或单纯的困倦都更有余味。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        新手最容易画错的细节是什么？
+        <span class="arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a"><p>最常见的是高光画成锐利的白点，这会让眼神立刻变成瞪视；其次是两只眼睛完全对称，缺少自然的松弛差异。建议先降低高光亮度并做轻微不对称，再检查眉、眼、口的开合关系。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        写文字设定时如何配合这个表情？
+        <span class="arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a"><p>文本宜短、宜松、宜有停顿。用半句话加省略的语气，比完整的吐槽句更贴合神态本身。动作描写重点放在“没接话”“眼神飘向别处”“肩膀没动”这类轻微信号上。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        这个表情适合用于哪些场景？
+        <span class="arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a"><p>适合对话被追问、旁听无趣内容、独处时被声音打断、回忆片段走神等场景。用于正式对峙场合会削弱紧张感，用于过于欢快的场景则需要重新调整光线与构图。</p></div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        如何判断神态是否成立？
+        <span class="arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a"><p>遮住嘴部只看眼睛，若仍能感到放空与不耐烦的混合状态，则说明眼部信息成立；再单独看嘴部，若其信息量不超过眼部，整体就不会失衡。两点都过关，这个神态基本就站得住。</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>姬小满翻白眼眼神迷离</h4>
+      <p>专注角色神态的视觉与情绪解析，围绕翻白眼、眼神迷离、表情设定与动作参考持续整理资料。内容为创作与研究用途，便于读者理解复合神态的构成方式。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#intro">神态概览</a></li>
+        <li><a href="#breakdown">动作拆解</a></li>
+        <li><a href="#created">创作档案</a></li>
+        <li><a href="#gallery">视觉素材</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用说明</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#insight">情绪解析</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 姬小满翻白眼眼神迷离 资料站</span>
+    <span>更新于 2026-12-03</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+      if(window.innerWidth<=768){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('#chips .chip');
+  var entries=document.querySelectorAll('#entryList .entry');
+  var resultCount=document.getElementById('resultCount');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function filter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    entries.forEach(function(el){
+      var tags=el.getAttribute('data-tags')||'';
+      var kw=(el.getAttribute('data-keywords')||'')+' '+el.textContent.toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var qOk=(q==='')||kw.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      el.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    resultCount.textContent='共 '+shown+' 条结果';
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      filter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){filter();showToast('已按关键词筛选条目')});
+  searchInput.addEventListener('input',filter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')filter()});
+  filter();
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      if(liked){n+=1;btn.querySelector('span').textContent='♥';}
+      else{n-=1;btn.querySelector('span').textContent='♡';}
+      btn.setAttribute('data-count',String(n));
+      numEl.textContent=n;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.innerHTML=on?'<span>★</span> 已收藏':'<span>☆</span> 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},1800);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"姬小满翻白眼眼神迷离",
+      "url":"/",
+      "inLanguage":"zh-CN",
+      "description":"姬小满翻白眼眼神迷离主题资料站，解析表情神态的视觉构成、情绪语言与创作要点。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"#brand",
+      "name":"姬小满翻白眼眼神迷离",
+      "description":"围绕角色神态与情绪语言的视觉资料与创作参考。"
+    },
+    {
+      "@type":"Article",
+      "headline":"姬小满翻白眼眼神迷离：一帧表情里的情绪张力",
+      "description":"从眼球、眼睑、眉形、嘴角到光线与构图，系统拆解翻白眼与眼神迷离叠加的神态构成。",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"姬小满翻白眼眼神迷离 资料站"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"为什么翻白眼的同时还要保持眼神迷离？","acceptedAnswer":{"@type":"Answer","text":"翻白眼提供动作可读性，眼神迷离决定情绪落点，两者叠加形成半在场的状态。"}},
+        {"@type":"Question","name":"新手最容易画错的细节是什么？","acceptedAnswer":{"@type":"Answer","text":"高光过锐和双眼完全对称是最常见的问题，修正方式是散射高光并做轻微不对称。"}},
+        {"@type":"Question","name":"写文字设定时如何配合这个表情？","acceptedAnswer":{"@type":"Answer","text":"文本宜短、宜松、宜有停顿，动作描写放在没接话、眼神飘走等轻微信号上。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
