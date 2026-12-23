@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一耽漫画官网_耽美漫画在线阅读平台_原创漫画作品更新</title>
+<meta name="description" content="一耽漫画官网是专注耽美漫画的在线阅读平台，汇集原创漫画、连载作品与连载更新提醒，提供高清画质阅读、作品筛选与社区互动体验。">
+<meta name="keywords" content="一耽漫画官网,耽美漫画,原创漫画,漫画在线阅读,漫画更新">
+<link rel="canonical" href="https://www.yidanmh.com/">
+<meta property="og:title" content="一耽漫画官网_耽美漫画在线阅读平台_原创漫画作品更新">
+<meta property="og:description" content="一耽漫画官网为读者提供耽美漫画在线阅读、原创连载更新、作者入驻与作品筛选功能，打造清爽舒适的阅读体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一耽漫画官网",
+  "url": "https://www.yidanmh.com/",
+  "inLanguage": "zh-CN",
+  "description": "一耽漫画官网是专注耽美漫画的在线阅读平台，提供原创漫画连载、作品筛选与更新提醒。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yidanmh.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-deep:#22307a;
+  --accent:#ff6b8b;
+  --accent-soft:#ffe6ec;
+  --ink:#1b1d2a;
+  --ink-soft:#4a4f66;
+  --line:#e2e6f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,48,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo::before{
+  content:"";width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--bg);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef1ff 0%,#f7f2ff 45%,#fff2f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.5rem;
+}
+.hero-badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.3;margin:0 0 1rem;color:var(--ink)}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:1.03rem;margin:0 0 1.6rem;max-width:36rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(61,90,254,.32)}
+.btn-primary:hover{background:#2f49e0;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats li{background:#fff;border-radius:14px;padding:.8rem 1rem;border:1px solid var(--line);text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft)}
+
+/* section */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.kicker{display:block;color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px;margin-bottom:.4rem}
+.bg-white{background:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;
+  width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfd8ff}
+.card-thumb{position:relative;overflow:hidden;background:#eef1ff}
+.card-thumb img{width:100%;height:180px;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-soft);padding-top:.4rem;border-top:1px dashed var(--line)}
+.pill{background:var(--accent-soft);color:#c2365a;padding:.15rem .6rem;border-radius:999px;font-size:.75rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.mini{
+  flex:1;border:1px solid var(--line);background:#f8f9ff;border-radius:9px;
+  padding:.35rem .4rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#a92049}
+.mini.saved{background:#e8f7ee;border-color:#4caf7d;color:#1f7d4c}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9edff,#ffeaf0);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.08rem}
+.feature p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:84px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#cfd8ff;box-shadow:var(--shadow)}
+.news-date{
+  text-align:center;background:var(--bg);border-radius:10px;padding:.4rem .2rem;line-height:1.2;
+}
+.news-date b{display:block;font-size:1.15rem;color:var(--brand-deep)}
+.news-date span{font-size:.75rem;color:var(--ink-soft)}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.news-tag{font-size:.75rem;color:var(--accent);border:1px solid var(--accent);padding:.15rem .55rem;border-radius:999px;white-space:nowrap}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#7b6bff);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.4vw,1.9rem);color:#fff}
+.cta-band p{margin:0 auto 1.4rem;max-width:40rem;color:#e3e8ff;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand-deep)}
+.cta-band .btn:hover{background:#eef1ff}
+
+/* footer */
+footer{background:#141a33;color:#b9c1dd;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#b9c1dd;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-desc{font-size:.9rem;line-height:1.8}
+.copyright{border-top:1px solid #2a3155;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141a33;color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,51,.6);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand-deep)}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin:.6rem 0 .25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.9rem;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:0;font-size:1.4rem;color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(61,90,254,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-art{order:-1}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    width:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-actions{width:100%;justify-content:flex-start;padding-bottom:.4rem}
+  .hero-stats{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;background:none;padding:0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">一耽漫画官网</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">热门作品</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">作者入驻</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="copyLink">复制官网链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">原创耽美漫画 · 每日连载更新</span>
+        <h1>一耽漫画官网，<span>耽美漫画</span>在线阅读的安心之选</h1>
+        <p>一耽漫画官网专注长篇与短篇耽美漫画的创作与呈现，汇集都市、校园、古风、悬疑等多种题材，支持清晰分镜阅读、书架收藏与更新提醒。无论你是刚入坑的读者，还是追更多年的老朋友，都能在这里找到节奏舒服、画风细腻的原创漫画作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览作品列表</a>
+          <a class="btn btn-ghost" href="#join">成为签约作者</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>1.2 万+</b><span>连载与完结作品</span></li>
+          <li><b>320 位</b><span>入驻原创作者</span></li>
+          <li><b>每日 8 时</b><span>固定更新时间</span></li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/yidanhero/900/640" alt="一耽漫画官网首页展示的耽美漫画原创连载作品封面合辑">
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WORKS</span>
+        <h2>正在连载的耽美漫画作品</h2>
+        <p>按题材筛选，或直接搜索作品名与作者名。以下作品均在<b>一耽漫画官网</b>独家连载，点击卡片可查看简介并加入书架。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="都市">都市</button>
+        <button class="tag" data-filter="校园">校园</button>
+        <button class="tag" data-filter="古风">古风</button>
+        <button class="tag" data-filter="悬疑">悬疑</button>
+        <button class="tag" data-filter="治愈">治愈</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品或作者" aria-label="搜索漫画作品或作者">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="都市" data-title="晚风与灯火的约定 青丘书店">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan1/600/420" alt="都市耽美漫画《晚风与灯火的约定》封面插画"></div>
+          <div class="card-body">
+            <h3>晚风与灯火的约定</h3>
+            <p>深夜书店老板与广告导演的十年重逢，一句“还记得那盏灯吗”引出跨越时间的双向奔赴。</p>
+            <div class="card-meta"><span>作者：青丘书店</span><span class="pill">都市</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="1824">赞 1824</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="校园" data-title="午后三点的篮球场 南枝">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan2/600/420" alt="校园耽美漫画《午后三点的篮球场》校园场景封面"></div>
+          <div class="card-body">
+            <h3>午后三点的篮球场</h3>
+            <p>转学生与校队队长在同一个夏天里第一次学会把话说完，球场边的告白安静却笃定。</p>
+            <div class="card-meta"><span>作者：南枝</span><span class="pill">校园</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="1369">赞 1369</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古风" data-title="雪落长安　一纸春秋 沈砚">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan3/600/420" alt="古风耽美漫画《雪落长安》人物与长街封面插画"></div>
+          <div class="card-body">
+            <h3>雪落长安</h3>
+            <p>史官之子与少年将军在乱世里交换秘密，雪夜长街，一笔春秋写尽克制与深情。</p>
+            <div class="card-meta"><span>作者：沈砚</span><span class="pill">古风</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="2107">赞 2107</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾港来信 陆行舟">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan4/600/420" alt="悬疑耽美漫画《雾港来信》海边雾气氛围封面"></div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>调查记者收到匿名信件，线索指向一位沉默的灯塔守夜人，真相与心动同时靠近。</p>
+            <div class="card-meta"><span>作者：陆行舟</span><span class="pill">悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="974">赞 974</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="窗帘上的小太阳 温和">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan5/600/420" alt="治愈系耽美漫画《窗帘上的小太阳》暖色封面插图"></div>
+          <div class="card-body">
+            <h3>窗帘上的小太阳</h3>
+            <p>合租两室的咖啡师与插画师，用每日一句早安把彼此的冬天慢慢捂热，节奏轻松治愈。</p>
+            <div class="card-meta"><span>作者：温和</span><span class="pill">治愈</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="1522">赞 1522</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="雨停之后说晚安 白榆">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/yidan6/600/420" alt="都市耽美漫画《雨停之后说晚安》雨夜街景封面"></div>
+          <div class="card-body">
+            <h3>雨停之后说晚安</h3>
+            <p>电台主播与急诊科医生的夜班交集，城市睡了之后，两个人的故事才真正开始。</p>
+            <div class="card-meta"><span>作者：白榆</span><span class="pill">都市</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="1188">赞 1188</button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PLATFORM</span>
+        <h2>一耽漫画官网的阅读与创作体验</h2>
+        <p>从阅读器到作者后台，一耽漫画官网在细节上为耽美漫画的内容呈现做了不少适配，让追更这件事更省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">01</div>
+          <h3>高清分镜阅读</h3>
+          <p>针对竖向条漫与跨页分镜分别优化，加载过程采用懒加载策略，弱网环境下也能顺畅翻页，长图细节清晰可辨。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">02</div>
+          <h3>书架与更新提醒</h3>
+          <p>收藏作品后自动进入个人书架，章节更新时在站内提示，读者不必反复刷新页面，追更节奏由自己掌握。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">03</div>
+          <h3>题材化筛选</h3>
+          <p>都市、校园、古风、悬疑、治愈等分类清晰，配合标签与关键词检索，快速定位想看的耽美漫画作品类型。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">04</div>
+          <h3>创作者工具</h3>
+          <p>提供章节分批上传、定时发布、数据概览与读者留言聚合，作者可以专注在分镜与脚本上，运营环节更轻量。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">05</div>
+          <h3>评论与互动</h3>
+          <p>每章下方都有独立的讨论区，支持点赞、回复与折叠展开，读者的反馈会被整理成阅读热度参考。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">06</div>
+          <h3>内容安全规范</h3>
+          <p>平台执行统一的发布审核与举报反馈机制，收到反馈后由编辑逐条核查，保证社区讨论保持友善。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS</span>
+        <h2>平台更新与连载资讯</h2>
+        <p>一耽漫画官网近期在作品上线、活动与功能优化方面的动态，帮助读者快速了解最新变化。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <div class="news-date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>《雪落长安》第三卷上线，同步开放作者访谈</h3>
+            <p>古风长篇将在本周五更新三章，作者沈砚同步分享了分镜草稿的制作思路，读者可在作品页留言参与话题讨论。</p>
+          </div>
+          <span class="news-tag">连载更新</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>书架新增批量管理，更新提醒更精准</h3>
+            <p>收藏夹支持按题材分组，读者可以单独开启某部作品的更新提醒，避免追更信息过多造成干扰。</p>
+          </div>
+          <span class="news-tag">功能优化</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>19</b><span>11月</span></div>
+          <div>
+            <h3>冬季新人短篇计划开启投稿</h3>
+            <p>面向首次投稿的作者开放短篇通道，题材不限，通过初审的作品将获得编辑一对一的分镜与节奏建议。</p>
+          </div>
+          <span class="news-tag">作者活动</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>07</b><span>11月</span></div>
+          <div>
+            <h3>阅读器夜间模式适配优化</h3>
+            <p>夜间模式重新调整了对比度与图片亮度曲线，长时间阅读时眼睛负担更低，条漫排版也不再出现图片断裂。</p>
+          </div>
+          <span class="news-tag">阅读体验</span>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>22</b><span>10月</span></div>
+          <div>
+            <h3>《雾港来信》第一季完结，合集阅读上线</h3>
+            <p>悬疑题材作品完成第一季连载，平台提供整季合集入口，方便新读者一次性补完前期伏笔与人物关系。</p>
+          </div>
+          <span class="news-tag">作品完结</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的耽美漫画故事，放到一耽漫画官网</h2>
+        <p>无论你是刚开始画分镜的新人，还是想为长篇寻找稳定连载渠道的作者，一耽漫画官网都提供清晰的投稿流程、透明的审核周期与稳定的发布支持。提交作品信息后，编辑会在五个工作日内给出反馈。</p>
+        <button class="btn" id="joinBtn">打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2>读者与作者常见问题</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">一耽漫画官网的作品更新有固定时间吗？</button>
+          <div class="faq-a">连载作品通常在每日上午八时集中推送更新，部分作者会自行设置每周固定更新日。加入书架后，作品页会显示预计更新区间，便于安排阅读时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏作品并接收提醒？</button>
+          <div class="faq-a">在作品卡片上点击“收藏”，该作品会进入个人书架。书架页面可按题材分组，并可单独开关某部作品的更新提醒，随时取消。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新人作者投稿需要准备什么材料？</button>
+          <div class="faq-a">建议准备作品名称、题材标签、300 字以内的故事梗概、前两话的分镜稿或成稿图片，以及可选的人物设定。资料越完整，编辑给出的反馈越具体。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台对内容有哪些规范要求？</button>
+          <div class="faq-a">所有作品需为作者原创，不得搬运他人画稿或脚本。涉及现实人物、热点事件的内容需避免不实信息。平台设有举报入口，读者反馈会在约定周期内完成核查。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读时遇到图片加载失败怎么办？</button>
+          <div class="faq-a">可先尝试刷新当前章节或切换网络环境。若问题持续，请在章节底部提交反馈并注明作品名与章节号，技术侧会根据日志定位具体原因。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一耽漫画官网</h3>
+        <p class="footer-desc">一耽漫画官网是一个专注耽美漫画的在线阅读与原创连载平台，持续为读者提供题材清晰、画质舒适的阅读环境，也为创作者提供轻量而可靠的发布工具。</p>
+      </div>
+      <div>
+        <h3>热门栏目</h3>
+        <ul>
+          <li><a href="#works">热门作品</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#works">都市耽美漫画</a></li>
+          <li><a href="#works">校园耽美漫画</a></li>
+          <li><a href="#works">古风耽美漫画</a></li>
+          <li><a href="#works">悬疑耽美漫画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作者服务</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#features">创作者工具</a></li>
+          <li><a href="#faq">审核说明</a></li>
+          <li><button class="mini" id="reportBtn" style="width:100%;margin-top:.2rem">举报与反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一耽漫画官网 · 原创耽美漫画在线阅读平台</span>
+      <span>本站内容为原创作品展示，欢迎读者合理反馈</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="joinTitle">投稿入口</h3>
+    <p>填写作品基本信息，编辑将在五个工作日内与你联系。请确保提交内容为本人原创。</p>
+    <label for="wName">作品名称</label>
+    <input id="wName" type="text" placeholder="例如：雪落长安">
+    <label for="wCat">题材</label>
+    <input id="wCat" type="text" placeholder="都市 / 校园 / 古风 / 悬疑 / 治愈">
+    <label for="wDesc">故事梗概</label>
+    <textarea id="wDesc" placeholder="300 字以内，简要说明人物关系与主线冲突"></textarea>
+    <button class="btn btn-primary" id="sendJoin" style="margin-top:1rem">提交投稿信息</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报与反馈</h3>
+    <p>如发现搬运、违规内容或功能异常，请描述具体情况，我们会尽快核查处理。</p>
+    <label for="rText">反馈内容</label>
+    <textarea id="rText" placeholder="请描述作品名称、章节或具体问题"></textarea>
+    <button class="btn btn-primary" id="sendReport" style="margin-top:1rem">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var filterBar = document.getElementById('filterBar');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (!kw || title.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = document.getElementById('emptyMsg');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.id = 'emptyMsg';
+        empty.textContent = '没有找到匹配的作品，试试更换题材标签或关键词。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    filterBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 & 收藏
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var liked = like.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      like.textContent = '赞 ' + n;
+      toast(liked ? '已为这部作品点赞' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入你的书架' : '已移出书架');
+    }
+  });
+
+  // FAQ 展开折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('官网链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var input = document.createElement('input');
+      input.value = url; document.body.appendChild(input); input.select();
+      try{ document.execCommand('copy'); toast('官网链接已复制'); }catch(err){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  // 弹窗
+  function openModal(id){ document.getElementById(id).classList.add('show'); }
+  function closeAll(){ document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); }); }
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeAll(); });
+    mask.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeAll); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+  document.getElementById('joinBtn').addEventListener('click', function(){ openModal('joinModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('sendJoin').addEventListener('click', function(){
+    var name = document.getElementById('wName').value.trim();
+    if(!name){ toast('请先填写作品名称'); return; }
+    closeAll(); toast('投稿信息已提交，编辑将尽快联系你');
+    document.getElementById('wName').value = '';
+    document.getElementById('wCat').value = '';
+    document.getElementById('wDesc').value = '';
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var txt = document.getElementById('rText').value.trim();
+    if(!txt){ toast('请填写反馈内容'); return; }
+    closeAll(); toast('反馈已收到，我们会尽快核查'); document.getElementById('rText').value = '';
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backTop.classList.add('show'); else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
